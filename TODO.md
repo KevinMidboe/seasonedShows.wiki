@@ -1,6 +1,6 @@
-## Api
-[] Remove our filtering of results from tmdb and add total page count.
-[] Check if matches with plex for lists as well as for search.
+## Api  
+- [ ] Remove our filtering of results from tmdb and add total page count.  
+- [ ] Check if matches with plex for lists as well as for search.
 
  - - - -
 ## Ideas
